@@ -10,8 +10,8 @@
 ## 📌 About Me
 - 🤖 **ML / AI Engineer**: I build LLM agents, RAG systems and computer-vision models, from research to deployed apps
 - 🎓 B.Tech at **NIT Rourkela** ('27)
-- 💼 ML Engineer Intern @ Intaligen · ML Intern @ Ericsson · GenAI Intern @ TeachBetter.ai
-- 🏅 Selected for Amazon ML Summer School · Semi-finalist, ET AI Hackathon 2026
+- 💼 ML Engineer Intern @ Intaligen | GenAI Intern @ TeachBetter.ai
+- 🏅 Selected for Amazon ML Summer School | National Winner @ Infra.Market Case Competition | National 3rd Place Winner @ PwC NextGen Case Competition |
 
 ## 🚀 Featured Projects
 | Project | What it does | Built with |
