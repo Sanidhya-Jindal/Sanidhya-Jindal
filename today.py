@@ -57,8 +57,8 @@ def github_stats():
         for c in api(f"/repos/{USER}/{r['name']}/stats/contributors") or []:
             if c.get("author") and c["author"]["login"].lower() == USER.lower():
                 commits += c["total"]
-                add += sum(w["a"] for w in c["weeks"])
-                dele += sum(w["d"] for w in c["weeks"])
+        for week, a, d in api(f"/repos/{USER}/{r['name']}/stats/code_frequency") or []:  # all commits in the repo
+            add, dele = add + a, dele - d
     return dict(repos=user["public_repos"], stars=sum(r["stargazers_count"] for r in own),
                 followers=user["followers"], commits=commits, add=add, dele=dele)
 
