@@ -8,10 +8,23 @@
 </picture>
 
 ## 📌 About Me
-- 🎓 B.Tech in Metallurgical & Materials Engineering at **NIT Rourkela** ('27)
-- 🤖 I build AI/ML systems: LLM agents, RAG pipelines and computer vision
+- 🤖 **ML / AI Engineer**: I build LLM agents, RAG systems and computer-vision models, from research to deployed apps
+- 🎓 B.Tech at **NIT Rourkela** ('27)
+- 💼 ML Engineer Intern @ Intaligen · ML Intern @ Ericsson · GenAI Intern @ TeachBetter.ai
+- 🏅 Selected for Amazon ML Summer School · Semi-finalist, ET AI Hackathon 2026
 
-## 📊 GitHub Stats & Trophies
+## 🚀 Featured Projects
+| Project | What it does | Built with |
+|---|---|---|
+| [SkySentry AI](https://github.com/Sanidhya-Jindal/skysentry-ai) | Agentic AI security analyst for drone surveillance ([live demo](https://skysentry-twb8.onrender.com)) | Python, LLM agents |
+| [Nyaya AI](https://github.com/Sanidhya-Jindal/nyaya-ai-) | Multi-agent RAG legal research assistant for Indian law, with a critique-and-refine loop | FastAPI, LangGraph, FAISS, Llama 3.1 |
+| [ECG Arrhythmia Transformer](https://github.com/Sanidhya-Jindal/ECG-Arrhythmia-Transformer) | Dual-branch 1D-CNN + Transformer for arrhythmia detection, 99.84% accuracy across four PhysioNet databases | PyTorch |
+| [Rice Grain Segmentation](https://github.com/Sanidhya-Jindal/rice-grain-segmentation) | Instance segmentation of rice grains with a 3-head U-Net and synthetic data | PyTorch, U-Net |
+| [FORENSYNC](https://github.com/Sanidhya-Jindal/forensync) | Forensic face identification and search | InsightFace, Qdrant |
+| [Campus](https://github.com/Sanidhya-Jindal/Campus) | AI campus security dashboard: data fusion, location prediction, face search and an LLM chatbot | ML, LLMs, pgvector |
+| [Spectralive](https://github.com/Sanidhya-Jindal/Spectralive) | Face anti-spoofing (liveness detection) with a dual-branch CDC + DWT CNN | PyTorch |
+
+## 📊 GitHub Activity
 <p align="center">
   <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sanidhya-jindal"><img src="https://www.gitskins.com/api/section/stats?username=sanidhya-jindal&theme=github-dark&mode=dark" alt="sanidhya-jindal's GitHub Stats" width="49%" /></a> -->
   <img src="https://streak-stats.demolab.com/?user=sanidhya-jindal&theme=nightowl&hide_border=true&cache_seconds=86400" alt="sanidhya-jindal's GitHub Streak"  />
@@ -20,9 +33,6 @@
 <!-- <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=sanidhya-jindal&theme=github-dark&mode=dark" alt="Top Languages" />
 </p> -->
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=sanidhya-jindal&theme=github-dark&mode=dark" alt="sanidhya-jindal's GitHub Stats" />
-</p>
 <p align="center">
   <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=sanidhya-jindal&theme=github-dark&mode=dark" alt="sanidhya-jindal's Activity Graph" />
 </p>

@@ -14,14 +14,14 @@
         %ug  . _ ______g_    #*
            L  %MT____g8TT%  q
            ^     *MMM***  %/d
-            K%g_  ______ggM ]
-           x   MMBBBBBBMM^  %2v
-         y^g     %MBBBM%%    g_X
-       _/  9g     %@M@%%    ggh  *~,_
-   _.<^     Ngg@  %MMM%%   @gB        *~._
-r^         , MBM%%%MMM%%%%%%#^gg
-         @@M%     %%%%%%%y  ggBBBg,
-         *%%%%%,__*q@@@@*   BMMMM%*
-              %%@MMwJq#  _gBM%%'
+            K%g_   _,___ggM ]
+           x    ^^^^^*^^'    ^v
+         y^                   ,X
+       _/                        *~,_
+   _.<^                               *~._
+r^         ,                  gg
+         @@M%               ggBBBg,
+         *%%%%%,__          BMMMM%*
+              %%@MMw,    _gBM%%'
                  *%. _g#BBM%*
                      *^ M%%

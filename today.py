@@ -10,8 +10,8 @@ WIDTH = 60  # characters per info line
 INFO = [
     ("OS", "Windows 11"),
     ("Uptime", None),  # filled in from BIRTH
-    ("Host", "NIT Rourkela"),
-    ("Kernel", "B.Tech, Metallurgical & Materials Engg."),
+    ("Host", "NIT Rourkela (B.Tech '27)"),
+    ("Kernel", "ML / AI Engineer"),
     ("IDE", "VS Code, Jupyter"),
     None,
     ("Languages.Programming", "Python, Java, JavaScript, SQL"),
@@ -20,6 +20,7 @@ INFO = [
     None,
     ("AI.Focus", "LLM Agents, RAG, Computer Vision"),
     ("AI.Stack", "PyTorch, LangChain, LangGraph, FastAPI"),
+    ("AI.Infra", "FAISS, Qdrant, pgvector, Docker"),
     ("Hobbies.Sports", "Table Tennis, Cricket"),
 ]
 CONTACT = [
@@ -48,19 +49,33 @@ def api(path):
     return None
 
 
+def contributions(created):
+    """Total contributions since the account was created (same number as the contribution calendar)."""
+    token = os.environ.get("ACCESS_TOKEN") or os.environ.get("GITHUB_TOKEN")
+    start, now = datetime.datetime.fromisoformat(created.replace("Z", "+00:00")), datetime.datetime.now(datetime.timezone.utc)
+    parts = []
+    while start < now:
+        end = min(start + datetime.timedelta(days=365), now)
+        parts.append(f'y{len(parts)}: contributionsCollection(from: "{start.isoformat()}", to: "{end.isoformat()}") '
+                     "{ contributionCalendar { totalContributions } }")
+        start = end
+    q = json.dumps({"query": f'{{ user(login: "{USER}") {{ {" ".join(parts)} }} }}'}).encode()
+    req = urllib.request.Request("https://api.github.com/graphql", data=q, headers={"Authorization": f"Bearer {token}", "User-Agent": USER})
+    with urllib.request.urlopen(req) as r:
+        data = json.load(r)["data"]["user"]
+    return sum(v["contributionCalendar"]["totalContributions"] for v in data.values())
+
+
 def github_stats():
     user = api(f"/users/{USER}")
     repos = api(f"/users/{USER}/repos?per_page=100&type=owner")
     own = [r for r in repos if not r["fork"]]
-    commits = add = dele = 0
+    add = dele = 0
     for r in own:
-        for c in api(f"/repos/{USER}/{r['name']}/stats/contributors") or []:
-            if c.get("author") and c["author"]["login"].lower() == USER.lower():
-                commits += c["total"]
         for week, a, d in api(f"/repos/{USER}/{r['name']}/stats/code_frequency") or []:  # all commits in the repo
             add, dele = add + a, dele - d
     return dict(repos=user["public_repos"], stars=sum(r["stargazers_count"] for r in own),
-                followers=user["followers"], commits=commits, add=add, dele=dele)
+                followers=user["followers"], contributions=contributions(user["created_at"]), add=add, dele=dele)
 
 
 def uptime(today):
@@ -101,10 +116,10 @@ def build_lines(s, today):
     lines += [kv(k, v) for k, v in CONTACT if v]
     lines += [". ", header("- GitHub Stats")]
     half = 31
-    lines.append(kv("Repos", f"{s['repos']}", half) + " | " + kv("Stars", f"{s['stars']}", WIDTH - half - 3, ""))
-    lines.append(kv("Commits", f"{s['commits']:,}", half) + " | " + kv("Followers", f"{s['followers']}", WIDTH - half - 3, ""))
+    lines.append(kv("Repos", f"{s['repos']}", half) + " | " + kv("Stars Earned", f"{s['stars']}", WIDTH - half - 3, ""))
+    lines.append(kv("Contributions", f"{s['contributions']:,}", half) + " | " + kv("Followers", f"{s['followers']}", WIDTH - half - 3, ""))
     tail = f" ( {s['add']:,}++, {s['dele']:,}-- )"
-    lines.append(kv("Lines of Code on GitHub", f"{s['add'] - s['dele']:,}", WIDTH - len(tail))
+    lines.append(kv("Lines of Code", f"{s['add'] - s['dele']:,}", WIDTH - len(tail))
                  + f' ( <tspan class="add">{s["add"]:,}++</tspan>, <tspan class="del">{s["dele"]:,}--</tspan> )')
     return lines
 
