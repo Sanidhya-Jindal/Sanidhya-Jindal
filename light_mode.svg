@@ -18,15 +18,15 @@
 <tspan x="15" y="290">        %ug  . _ ______g_    #*</tspan>
 <tspan x="15" y="310">           L  %MT____g8TT%  q</tspan>
 <tspan x="15" y="330">           ^     *MMM***  %/d</tspan>
-<tspan x="15" y="350">            K%g_  ______ggM ]</tspan>
-<tspan x="15" y="370">           x   MMBBBBBBMM^  %2v</tspan>
-<tspan x="15" y="390">         y^g     %MBBBM%%    g_X</tspan>
-<tspan x="15" y="410">       _/  9g     %@M@%%    ggh  *~,_</tspan>
-<tspan x="15" y="430">   _.&lt;^     Ngg@  %MMM%%   @gB        *~._</tspan>
-<tspan x="15" y="450">r^         , MBM%%%MMM%%%%%%#^gg</tspan>
-<tspan x="15" y="470">         @@M%     %%%%%%%y  ggBBBg,</tspan>
-<tspan x="15" y="490">         *%%%%%,__*q@@@@*   BMMMM%*</tspan>
-<tspan x="15" y="510">              %%@MMwJq#  _gBM%%'</tspan>
+<tspan x="15" y="350">            K%g_   _,___ggM ]</tspan>
+<tspan x="15" y="370">           x    ^^^^^*^^'    ^v</tspan>
+<tspan x="15" y="390">         y^                   ,X</tspan>
+<tspan x="15" y="410">       _/                        *~,_</tspan>
+<tspan x="15" y="430">   _.&lt;^                               *~._</tspan>
+<tspan x="15" y="450">r^         ,                  gg</tspan>
+<tspan x="15" y="470">         @@M%               ggBBBg,</tspan>
+<tspan x="15" y="490">         *%%%%%,__          BMMMM%*</tspan>
+<tspan x="15" y="510">              %%@MMw,    _gBM%%'</tspan>
 <tspan x="15" y="530">                 *%. _g#BBM%*</tspan>
 <tspan x="15" y="550">                     *^ M%%</tspan>
 </text>
@@ -34,8 +34,8 @@
 <tspan x="426.4" y="70">sanidhya@jindal ————————————————————————————————————————————</tspan>
 <tspan x="426.4" y="90">. <tspan class="key">OS</tspan>:<tspan class="cc"> ........................................... </tspan><tspan class="value">Windows 11</tspan></tspan>
 <tspan x="426.4" y="110">. <tspan class="key">Uptime</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="value">21 years, 2 months, 4 days</tspan></tspan>
-<tspan x="426.4" y="130">. <tspan class="key">Host</tspan>:<tspan class="cc"> ....................................... </tspan><tspan class="value">NIT Rourkela</tspan></tspan>
-<tspan x="426.4" y="150">. <tspan class="key">Kernel</tspan>:<tspan class="cc"> .......... </tspan><tspan class="value">B.Tech, Metallurgical &amp; Materials Engg.</tspan></tspan>
+<tspan x="426.4" y="130">. <tspan class="key">Host</tspan>:<tspan class="cc"> .......................... </tspan><tspan class="value">NIT Rourkela (B.Tech '27)</tspan></tspan>
+<tspan x="426.4" y="150">. <tspan class="key">Kernel</tspan>:<tspan class="cc"> ................................. </tspan><tspan class="value">ML / AI Engineer</tspan></tspan>
 <tspan x="426.4" y="170">. <tspan class="key">IDE</tspan>:<tspan class="cc"> .................................... </tspan><tspan class="value">VS Code, Jupyter</tspan></tspan>
 <tspan x="426.4" y="190">. </tspan>
 <tspan x="426.4" y="210">. <tspan class="key">Languages.Programming</tspan>:<tspan class="cc"> ..... </tspan><tspan class="value">Python, Java, JavaScript, SQL</tspan></tspan>
@@ -44,14 +44,15 @@
 <tspan x="426.4" y="270">. </tspan>
 <tspan x="426.4" y="290">. <tspan class="key">AI.Focus</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">LLM Agents, RAG, Computer Vision</tspan></tspan>
 <tspan x="426.4" y="310">. <tspan class="key">AI.Stack</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">PyTorch, LangChain, LangGraph, FastAPI</tspan></tspan>
-<tspan x="426.4" y="330">. <tspan class="key">Hobbies.Sports</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">Table Tennis, Cricket</tspan></tspan>
-<tspan x="426.4" y="350">. </tspan>
-<tspan x="426.4" y="370">- Contact ——————————————————————————————————————————————————</tspan>
-<tspan x="426.4" y="390">. <tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ...................... </tspan><tspan class="value">sanidhya-jindal-08b3b9290</tspan></tspan>
-<tspan x="426.4" y="410">. </tspan>
-<tspan x="426.4" y="430">- GitHub Stats —————————————————————————————————————————————</tspan>
-<tspan x="426.4" y="450">. <tspan class="key">Repos</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">15</tspan> | <tspan class="key">Stars</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">0</tspan></tspan>
-<tspan x="426.4" y="470">. <tspan class="key">Commits</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">75</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">3</tspan></tspan>
-<tspan x="426.4" y="490">. <tspan class="key">Lines of Code on GitHub</tspan>:<tspan class="cc"> . </tspan><tspan class="value">378,623</tspan> ( <tspan class="add">1,434,630++</tspan>, <tspan class="del">1,056,007--</tspan> )</tspan>
+<tspan x="426.4" y="330">. <tspan class="key">AI.Infra</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">FAISS, Qdrant, pgvector, Docker</tspan></tspan>
+<tspan x="426.4" y="350">. <tspan class="key">Hobbies.Sports</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">Table Tennis, Cricket</tspan></tspan>
+<tspan x="426.4" y="370">. </tspan>
+<tspan x="426.4" y="390">- Contact ——————————————————————————————————————————————————</tspan>
+<tspan x="426.4" y="410">. <tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ...................... </tspan><tspan class="value">sanidhya-jindal-08b3b9290</tspan></tspan>
+<tspan x="426.4" y="430">. </tspan>
+<tspan x="426.4" y="450">- GitHub Stats —————————————————————————————————————————————</tspan>
+<tspan x="426.4" y="470">. <tspan class="key">Repos</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">15</tspan> | <tspan class="key">Stars Earned</tspan>:<tspan class="cc"> .......... </tspan><tspan class="value">0</tspan></tspan>
+<tspan x="426.4" y="490">. <tspan class="key">Contributions</tspan>:<tspan class="cc"> .......... </tspan><tspan class="value">103</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">3</tspan></tspan>
+<tspan x="426.4" y="510">. <tspan class="key">Lines of Code</tspan>:<tspan class="cc"> ...... </tspan><tspan class="value">378,648</tspan> ( <tspan class="add">1,434,685++</tspan>, <tspan class="del">1,056,037--</tspan> )</tspan>
 </text>
 </svg>
