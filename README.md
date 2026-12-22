@@ -16,7 +16,6 @@
 ## 🚀 Featured Projects
 | Project | What it does | Built with |
 |---|---|---|
-| [SkySentry AI](https://github.com/Sanidhya-Jindal/skysentry-ai) | Agentic AI security analyst for drone surveillance ([live demo](https://skysentry-twb8.onrender.com)) | Python, LLM agents |
 | [Nyaya AI](https://github.com/Sanidhya-Jindal/nyaya-ai-) | Multi-agent RAG legal research assistant for Indian law, with a critique-and-refine loop | FastAPI, LangGraph, FAISS, Llama 3.1 |
 | [ECG Arrhythmia Transformer](https://github.com/Sanidhya-Jindal/ECG-Arrhythmia-Transformer) | Dual-branch 1D-CNN + Transformer for arrhythmia detection, 99.84% accuracy across four PhysioNet databases | PyTorch |
 | [Rice Grain Segmentation](https://github.com/Sanidhya-Jindal/rice-grain-segmentation) | Instance segmentation of rice grains with a 3-head U-Net and synthetic data | PyTorch, U-Net |
